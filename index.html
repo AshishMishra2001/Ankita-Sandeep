@@ -938,24 +938,25 @@ Your presence is the greatest gift we could ask for.&nbsp;।।</p>
 
   // Share
   const shareUrl = () => { const u = new URL(location.href); u.searchParams.delete("to"); return u.href; };
-  const shareText = `💍✨ *Ankita & Sandeep | 02 February 2027* ✨💕
+  const shareText = `💐🙏 *With the blessings of the Almighty and our elders,*
 
-🌸💖 With hearts full of joy, gratitude, and excitement, we are delighted to invite you to celebrate one of the most beautiful moments of our lives! 🥰🎊
+We, *Shri Hriday Ram Chaudhary and Smt. Gayatri Devi*, joyfully invite you to the wedding of our beloved daughter
 
-As we begin this beautiful journey of togetherness, your presence, love, and heartfelt blessings would make our special day even more meaningful and memorable. 👫💫❤️
+💍 *Ankita*
+with
+🤵 *Sandeep*
 
-🕊️🌷 *Your presence would be our greatest gift, and your blessings our most cherished treasure.* 🙏💝
+📅 *Tuesday, 02 February 2027*
 
-💌✨ *You are cordially invited to celebrate with us!*
+🕊️ Your gracious presence and blessings will mean the world to our family as we celebrate this auspicious occasion and the beginning of a beautiful new journey.
 
-📜🌐 *Explore Our Wedding Invitation & Event Details:*
-
+📜🌐 *Wedding Invitation & Event Details:*
 🔗 ${shareUrl()}
 
-🥂🎉 We eagerly look forward to sharing our happiness, creating beautiful memories, and celebrating this special occasion with you! 🌹💃🕺
+💐 We look forward to welcoming you and celebrating together.
 
-💞 *With love & warm regards,*
-*Sandeep & Ankita* 🙏❤️💍`;
+*With warm regards,*
+*Hriday Ram Chaudhary & family* 🙏`;
   $("share-wa").addEventListener("click", () => {
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
   });
