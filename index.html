@@ -32,7 +32,7 @@
     --hindi: "Tiro Devanagari Hindi", serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scrollbar-gutter: stable both-edges; }
+  html { scroll-behavior: smooth; scrollbar-gutter: stable both-edges; overflow-x: clip; }
   body {
     margin: 0;
     background: var(--bg);
@@ -55,7 +55,6 @@
     position: absolute; inset: 0;
     background: url("assets/bg.JPG") 52% 35% / cover no-repeat;
     opacity: var(--photo, .6);
-    transform: scale(1.04);
     transition: opacity .25s linear;
   }
   .backdrop .tint {
@@ -137,9 +136,9 @@
     background:
       radial-gradient(circle at 50% 42%, rgba(226, 184, 111, .16), transparent 35%),
       linear-gradient(180deg, rgba(29, 14, 36, .78), rgba(20, 10, 27, .88));
-    transition: opacity 1.1s ease, transform 1.1s ease;
+    transition: opacity 1.1s ease;
   }
-  .intro.gone { opacity: 0; transform: scale(1.06); pointer-events: none; }
+  .intro.gone { opacity: 0; pointer-events: none; }
   .intro .eyebrow { color: var(--gold-l); }
   .mandala-box { position: relative; width: 210px; height: 210px; margin: 30px auto 26px; }
   .mandala-box::before { content: ""; position: absolute; inset: -30px; border-radius: 50%; background: radial-gradient(circle, rgba(245, 220, 166, .32), transparent 62%); animation: pulse 3.4s ease-in-out infinite; }
