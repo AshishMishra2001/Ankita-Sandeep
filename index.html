@@ -938,9 +938,26 @@ Your presence is the greatest gift we could ask for.&nbsp;।।</p>
 
   // Share
   const shareUrl = () => { const u = new URL(location.href); u.searchParams.delete("to"); return u.href; };
-  const shareText = "शुभ विवाह 💍 Ankita & Sandeep · मंगलवार, 02 फरवरी 2027";
+  const shareText = `💍✨ *Sandeep & Ankita | 02 February 2027* ✨💕
+
+🌸💖 With hearts full of joy, gratitude, and excitement, we are delighted to invite you to celebrate one of the most beautiful moments of our lives! 🥰🎊
+
+As we begin this beautiful journey of togetherness, your presence, love, and heartfelt blessings would make our special day even more meaningful and memorable. 👫💫❤️
+
+🕊️🌷 *Your presence would be our greatest gift, and your blessings our most cherished treasure.* 🙏💝
+
+💌✨ *You are cordially invited to celebrate with us!*
+
+📜🌐 *Explore Our Wedding Invitation & Event Details:*
+
+🔗 ${shareUrl()}
+
+🥂🎉 We eagerly look forward to sharing our happiness, creating beautiful memories, and celebrating this special occasion with you! 🌹💃🕺
+
+💞 *With love & warm regards,*
+*Sandeep & Ankita* 🙏❤️💍`;
   $("share-wa").addEventListener("click", () => {
-    window.open(`https://wa.me/?text=${encodeURIComponent(shareText + "\n" + shareUrl())}`, "_blank", "noopener");
+    window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
   });
   $("copy-btn").addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(shareUrl()); toast("Link copied"); }
